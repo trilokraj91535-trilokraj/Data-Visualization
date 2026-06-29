@@ -1,0 +1,21 @@
+Slide No.,Title,Category,Key Points
+1,Data Analytics - Project 4: Industrial Training Kit,Cover,Title slide by DecodeLabs | Batch 2026
+2,Welcome to the Team!,Introduction,Data Analyst role at DecodeLabs | Project 4 = Optional Mastery Phase: Data Visualization | Focus on Data Storytelling
+3,Project 4: Data Visualization,Project Overview,Goal: Create visual data representations | Key Requirements: charts (bar/line/pie) | Key Skills: data visualization and storytelling
+4,Project 4 - The Intern's Playbook,Section Intro,Boardroom-Ready Insights | Mastering 3 disciplines: Architect + Editor + Storyteller
+5,Your mandate shifts from finding the pattern to explaining it,Concept,Raw Data → Strategic Visualization → Executive Action | 67% visual vs 50% verbal conviction (Wharton) | 5x faster decisions (Bain)
+6,Distinguish between exploratory and explanatory delivery,Concept,Exploratory (Analyst): complex dashboards to find patterns | Explanatory (Executive): single polished slide to drive decisions
+7,Form follows function: define the insight before the chart,Pillar 1 - Architect,3-step: Business Question → Analytical Need → Visual Solution | Never ask 'what chart looks good?'
+8,The Chart Selection Matrix,Pillar 1 - Architect,Bar=compare categories | Line=trend over time | Scatter=relationship | Stacked Bar=parts of whole | Avoid pie charts with more than 3 slices
+9,Maintain architectural honesty and axis integrity,Pillar 1 - Architect,Always start bar axes at zero | Avoid 3D effects | Lie Factor (Tufte): chart size must match data size
+10,Maximize the Data-Ink Ratio,Pillar 2 - Editor,Tufte's rule: dedicate majority of ink to actual data | Delete non-helpful pixels | Simplicity reduces cognitive load
+11,Ruthlessly eradicate chartjunk,Pillar 2 - Editor,Remove 3D rendering + heavy grids + unnecessary borders + decorative backgrounds | Clean chart = honest chart
+12,Reduce cognitive load with direct labeling,Pillar 2 - Editor,Legends force memory load | Directly label data points and bars | Information should be self-contained
+13,Color is a tool for highlighting not decoration,Pillar 2 - Editor,5-7 hues max | Muted greys for context + single bold accent | 8% men are color blind - never rely on color alone
+14,The anatomy of a boardroom-ready slide,Pillar 3 - Storyteller,4 elements: Action Title + Singular Chart Area + Whitespace (40-50%) + Footnotes & Citations
+15,Write action titles that state the conclusion,Pillar 3 - Storyteller,Bad: 'Q3 Sales by Region' | Good: 'Q3 Sales spiked 25% in the West driven by the new AI marketing campaign'
+16,Structure the data narrative with the SCR framework,Pillar 3 - Storyteller,Situation → Complication → Resolution | Maps data points directly to story beats
+17,Design for the 5-second rule and the So What?,Pillar 3 - Storyteller,Executive must understand core problem in 5 seconds | KPIs top-left | Always answer 'what should we do next?'
+18,The Project 4 Blueprint: From noise to signal,Summary,Architect: axis integrity + right chart type | Editor: data-ink ratio + no chartjunk + direct labels | Storyteller: action titles + SCR + one slide one message
+19,Conclusion,Conclusion,Submit completed tasks to portal | Project is optional (certification already earned) | DecodeLabs closing message
+20,Thank You,Contact,Phone: +91 89330 06408 | Email: decodelabs.tech@gmail.com | Web: www.decodelabs.tech | Location: Greater Lucknow India
